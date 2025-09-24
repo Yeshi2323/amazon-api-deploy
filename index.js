@@ -8,7 +8,7 @@ app.use(cors({ origin: true }));
 app.use(express.json());
 
 app.get("/", (req, res) => {
-  res.status(200).json({ message: "Hello from Firebase!" });
+  res.status(200).json({ message: "Success!" });
 });
 app.post("/payments/create", async (req, res) => {
   const total = req.query.total;
